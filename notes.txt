@@ -1,0 +1,5 @@
+WEBD-
+
+Basic- client,server,browser
+Client requests the browser and it goes to the server to take that website and complete the request.
+ideally server error - 200
